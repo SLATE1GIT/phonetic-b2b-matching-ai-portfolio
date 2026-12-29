@@ -1,0 +1,157 @@
+id_a,id_b,name_raw_a,name_raw_b,biz_name_score,legal_name_score,eff_name_score,address_score,city_match,composite_score,best_match_rank_a,best_match_rank_b,tier,tier_reason
+A001_14TEN,B001_14TEN,14TENN,14TENN,1,null,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A002_3RDLI,B002_3RDAN,3rd & Lindsley Bar & Grill,3rd and Linsdley Bar & Grill,0.9833,0.5,0.9833,0,1,0.545,1,1,PROBABLE,Good name + same street with nearby street number
+A004_ACMEF,B004_ACMEF,Acme Feed and Seed,ACME Feed & Seed,1,0.7714,1,1,0,0.825,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A005_AJSGO,B006_AJSGO,AJ's Good Time Bar,AJ'S GOOD TIME BAR,1,null,1,1,0,0.825,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A006_BAILE,B038_KCLUC,Bailey's,"KC LUCKY BASTARD, LLC",0.5172,null,0.5172,1,1,0.7551,1,1,NO_MATCH,Below raised POSSIBLE tolerance
+A007_BARRE,B007_BARRE,Barrel Proof,BARREL PROOF NASHVILLE,0.9091,0.8857,0.9091,0.95,0,0.8075,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A008_BBKIN,B013_BOURB,BB Kings Blues Club,Bourbon Street Blues & Boogie,0.6588,0.6344,0.6588,0,0,0.3726,1,3,NO_MATCH,Below raised POSSIBLE tolerance
+A009_BIGSH,B008_BIGSH,Big Shotz,Big Shotz,1,0.5315,1,0.8063,0,0.7572,1,1,LIKELY,Strong name + good address; phone not conflicting
+A010_BLACK,B009_BLACK,Black Rabbit,BLACK RABBIT,1,null,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A011_BLUEB,B010_BLUEB,Bluebird Cafe,Bluebird Cafe,1,0.9368,1,0,1,0.55,1,1,DIFFERENT_LOCATION,Name matches but addresses conflict - likely same name at a different location
+A011_BLUEB,B029_HARDR,Bluebird Cafe,Hard Rock Cafe,0.6795,0.491,0.6795,0,1,0.4538,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A011_BLUEB,B083_THELI,Bluebird Cafe,THE LISTENING ROOM CAFE,0.6479,null,0.6479,0,1,0.4444,3,2,NO_MATCH,Below raised POSSIBLE tolerance
+A012_BOBBY,B011_BOBBY,Bobby's Idle Hour Tavern,BOBBY'S IDLE HOUR TAVERN,1,null,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A013_BOOTL,B012_BOOTL,Bootleggers Inn,Bootleggers Inn,1,0.8997,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A014_BOURB,B013_BOURB,Bourbon Street Blues & Boogie Bar,Bourbon Street Blues & Boogie,1,0.9688,1,0.9714,0,0.815,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A015_CATEG,B017_CATEG,Category 10,CATEGORY 10,1,null,1,0.95,0,0.8075,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A016_CLEME,B019_CLEME,Clementine,CLEMENTINE,1,null,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A017_DEESC,B020_DEESC,Dee's Country Cocktail Lounge,DEE'S COUNTRY COCKTAIL LOUNGE,1,null,1,0.8571,1,0.85,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A018_DIERK,B021_DIERK,Dierks Bentley's Whiskey Row - Nashville,DIERKS BENTLEY'S WHISKEY ROW,0.94,null,0.94,1,1,0.896,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A018_DIERK,B063_PUBNA,Dierks Bentley's Whiskey Row - Nashville,"Pub Nashville, LLC",0.4444,0.4444,0.4444,0.3889,1,0.5194,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A018_DIERK,B035_JELLY,Dierks Bentley's Whiskey Row - Nashville,JELLY ROLL'S GOOD NIGHT NASHVILLE,0.6409,null,0.6409,0,1,0.4423,3,1,NO_MATCH,Below raised POSSIBLE tolerance
+A018_DIERK,B066_REDNE,Dierks Bentley's Whiskey Row - Nashville,REDNECK RIVIERA NASHVILLE,0.6375,null,0.6375,0,1,0.4413,4,2,NO_MATCH,Below raised POSSIBLE tolerance
+A018_DIERK,B097_WHISK,Dierks Bentley's Whiskey Row - Nashville,WHISKEY BENT SALOON,0.6139,null,0.6139,0,1,0.4342,5,2,NO_MATCH,Below raised POSSIBLE tolerance
+A018_DIERK,B007_BARRE,Dierks Bentley's Whiskey Row - Nashville,BARREL PROOF NASHVILLE,0.5855,0.5009,0.5855,0,1,0.4257,6,4,NO_MATCH,Below raised POSSIBLE tolerance
+A018_DIERK,B052_NASHV,Dierks Bentley's Whiskey Row - Nashville,NASHVILLE URBAN WINERY,0.5757,null,0.5757,0,1,0.4227,7,7,NO_MATCH,Below raised POSSIBLE tolerance
+A018_DIERK,B059_OLERE,Dierks Bentley's Whiskey Row - Nashville,OLE RED NASHVILLE,0.5297,null,0.5297,0,1,0.4224,8,5,NO_MATCH,Below raised POSSIBLE tolerance
+A018_DIERK,B085_THENA,Dierks Bentley's Whiskey Row - Nashville,The Nashville Palace,0.4292,0.5238,0.5238,0,1,0.4071,9,6,NO_MATCH,Below raised POSSIBLE tolerance
+A018_DIERK,B079_THECO,Dierks Bentley's Whiskey Row - Nashville,The Cobra Nashville,0.4602,null,0.4602,0,1,0.3881,10,6,NO_MATCH,Below raised POSSIBLE tolerance
+A019_DRKMT,B022_DRKMT,Drkmttr Collective,DRKMTTR COLLECTIVE,1,null,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A020_EASTS,B023_EASTS,Eastside Bowl,EASTSIDE BOWL,1,null,1,0.7234,1,0.8032,1,1,PROBABLE,Good name with address or phone support
+A021_EXITI,B024_EXITI,EXIT/IN,EXIT/IN,1,null,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A023_FLAMI,B025_FLAMI,Flamingo Cocktail Club,FLAMINGO COCKTAIL CLUB,1,null,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A023_FLAMI,B089_THETW,Flamingo Cocktail Club,THE TWELVE THIRTY CLUB,0.5253,null,0.5253,0,1,0.4076,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A024_FLEET,B026_FLEET,Fleet Street Pub,FLEET STREET PUB,1,null,1,0.9214,0,0.7975,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A025_FRIEN,B027_FRIEN,Friends In Low Places Bar & Honky-Tonk,FRIENDS IN LOW PLACES,0.9313,null,0.9313,1,1,0.8794,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A026_HARDR,B029_HARDR,Hard Rock Cafe,Hard Rock Cafe,1,0.87,1,0.8889,0,0.7861,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A027_HOMEG,B030_HOMEG,Homegrown Taproom & Kitchen,HOMEGROWN TAPROOM & MARKETPLACE,0.9141,null,0.9141,0.87,0,0.7475,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A028_HONKY,B031_HONKY,Honky Tonk Central,Honky Tonk Central,1,0.4476,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A029_HOPSC,B033_HOPSA,Hops & Crafts,HOPS AND CRAFTS,1,null,1,0.9529,1,0.8835,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A030_JASON,B034_JASON,Jason Aldean’s Kitchen & Rooftop Bar,JASON ALDEAN'S KITCHEN AND ROOFTOP BAR,0.9867,null,0.9867,1,0,0.821,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A031_JIMMY,B036_JIMMY,Jimmy Buffett Margaritaville,Jimmy Buffett's Margaritaville,0.9867,0.594,0.9867,1,0,0.821,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A032_KIDRO,B039_KIDRO,Kid Rock’s Big Honky Tonk and Rock n’ Roll Steakhouse,KID ROCKS BIG ASS HONKY TONK ROCK N ROLL AND STEAKHOUSE,0.9111,null,0.9111,0,0,0.4483,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A033_LADAN,B040_LADAN,La Danse,LA DANSE BAR,1,null,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A034_LAINE,B041_LAINE,Lainey Wilson's Bell Bottoms Up,Lainey Wilson's Bell Bottoms Up,1,null,1,0.95,1,0.8825,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A034_LAINE,B017_CATEG,Lainey Wilson's Bell Bottoms Up,CATEGORY 10,0.4386,null,0.4386,0.6597,1,0.6125,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A035_LAKES,B042_LAKES,Lakeside Lounge,LAKESIDE LOUNGE BNA,0.9333,null,0.9333,1,1,0.88,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A035_LAKES,B047_LUCKY,Lakeside Lounge,LUCKY3 STAR BAR,0.5943,null,0.5943,0,1,0.4283,2,2,NO_MATCH,Survived blocking but no meaningful matching signals
+A036_LAYLA,B043_LAYLA,Layla's Honky Tonk,Layla's,1,0.2875,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A037_LEGEN,B044_LEGEN,Legends Corner,"Legends Corner, Inc.",0.94,0.94,0.94,1,1,0.882,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A037_LEGEN,B082_THELE,Legends Corner,THE LEGENDARY SANTA'S PUB,0.8405,null,0.8405,0,1,0.5022,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A038_LISTE,B083_THELI,Listening Room Cafe,THE LISTENING ROOM CAFE,1,null,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A039_LIVEO,B046_LIVEO,Live Oak LLC,LIVE OAK,1,null,1,0,1,0.55,1,1,PROBABLE,Good name + same street with nearby street number
+A040_LOVEA,B052_NASHV,Love and Exile,NASHVILLE URBAN WINERY,0.5299,null,0.5299,1,1,0.759,1,1,NO_MATCH,Below raised POSSIBLE tolerance
+A040_LOVEA,B084_THELO,Love and Exile,THE LOST PADDY IRISH PUB & RESTAURANT,0.64,null,0.64,0.4924,1,0.6143,2,1,NO_MATCH,Below raised POSSIBLE tolerance
+A041_LUCKY,B047_LUCKY,Lucky's Three Star Bar,LUCKY3 STAR BAR,0.8529,null,0.8529,0.95,1,0.8384,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A041_LUCKY,B042_LAKES,Lucky's Three Star Bar,LAKESIDE LOUNGE BNA,0.6274,null,0.6274,0,1,0.4382,2,2,NO_MATCH,Survived blocking but no meaningful matching signals
+A042_LUKES,B048_LUKES,LUKE's 32 Bridge Food + Drink,LUKE'S 32 BRIDGE FOOD + DRINK,1,null,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A043_MIRAN,B016_CASAR,Miranda Lambert's Casa Rosa,CASA ROSA,0.4907,null,0.8,1,1,0.7472,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A044_MOTHE,B050_MOTHE,Mother's Ruin,MOTHER'S RUIN,1,null,1,0.95,1,0.8825,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A046_NASHV,B028_HANKW,Nashville Crossroads,HANK WILLIAMS JR BOOGIE BAR,0.61,null,0.61,1,1,0.783,1,1,NO_MATCH,Below raised POSSIBLE tolerance
+A046_NASHV,B063_PUBNA,Nashville Crossroads,"Pub Nashville, LLC",0.87,0.87,0.87,0,1,0.511,2,3,NO_MATCH,Below raised POSSIBLE tolerance
+A046_NASHV,B085_THENA,Nashville Crossroads,The Nashville Palace,0.8533,0.8433,0.8533,0,1,0.506,3,1,NO_MATCH,Below raised POSSIBLE tolerance
+A046_NASHV,B052_NASHV,Nashville Crossroads,NASHVILLE URBAN WINERY,0.8328,null,0.8328,0,1,0.4998,4,2,NO_MATCH,Below raised POSSIBLE tolerance
+A046_NASHV,B079_THECO,Nashville Crossroads,The Cobra Nashville,0.6096,null,0.6096,0,1,0.4555,5,4,NO_MATCH,Below raised POSSIBLE tolerance
+A046_NASHV,B035_JELLY,Nashville Crossroads,JELLY ROLL'S GOOD NIGHT NASHVILLE,0.5295,null,0.5295,0,1,0.4217,6,4,NO_MATCH,Below raised POSSIBLE tolerance
+A046_NASHV,B059_OLERE,Nashville Crossroads,OLE RED NASHVILLE,0.5657,null,0.5657,0,1,0.4197,7,6,NO_MATCH,Below raised POSSIBLE tolerance
+A046_NASHV,B007_BARRE,Nashville Crossroads,BARREL PROOF NASHVILLE,0.5182,0.5637,0.5637,0,1,0.4191,8,5,NO_MATCH,Below raised POSSIBLE tolerance
+A046_NASHV,B066_REDNE,Nashville Crossroads,REDNECK RIVIERA NASHVILLE,0.4833,null,0.4833,0,1,0.395,9,5,NO_MATCH,Below raised POSSIBLE tolerance
+A047_NASHV,B085_THENA,Nashville Palace,The Nashville Palace,1,0.928,1,0,0,0.475,1,3,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A047_NASHV,B063_PUBNA,Nashville Palace,"Pub Nashville, LLC",0.8925,0.8925,0.8925,0,0,0.4428,2,4,NO_MATCH,Below raised POSSIBLE tolerance
+A047_NASHV,B052_NASHV,Nashville Palace,NASHVILLE URBAN WINERY,0.8591,null,0.8591,0,0,0.4327,3,6,NO_MATCH,Below raised POSSIBLE tolerance
+A048_NATIO,B053_NATIO,Nations Bar and Grill,NATIONS BAR & GRILL,1,null,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A049_NEIGH,B054_NEIGH,Neighbors Nashville - Sylvan Park,NEIGHBORS SYLVAN PARK,0.883,null,0.883,0,1,0.5433,1,1,PROBABLE,Good name + same street with nearby street number
+A049_NEIGH,B052_NASHV,Neighbors Nashville - Sylvan Park,NASHVILLE URBAN WINERY,0.7285,null,0.7285,0,1,0.4685,2,4,NO_MATCH,Below raised POSSIBLE tolerance
+A049_NEIGH,B085_THENA,Neighbors Nashville - Sylvan Park,The Nashville Palace,0.6561,0.6538,0.6561,0,1,0.4468,3,4,NO_MATCH,Below raised POSSIBLE tolerance
+A049_NEIGH,B007_BARRE,Neighbors Nashville - Sylvan Park,BARREL PROOF NASHVILLE,0.6462,0.5238,0.6462,0,1,0.4439,4,3,NO_MATCH,Below raised POSSIBLE tolerance
+A049_NEIGH,B079_THECO,Neighbors Nashville - Sylvan Park,The Cobra Nashville,0.6231,null,0.6231,0,1,0.4369,5,5,NO_MATCH,Below raised POSSIBLE tolerance
+A049_NEIGH,B059_OLERE,Neighbors Nashville - Sylvan Park,OLE RED NASHVILLE,0.6197,null,0.6197,0,1,0.4359,6,4,NO_MATCH,Below raised POSSIBLE tolerance
+A049_NEIGH,B066_REDNE,Neighbors Nashville - Sylvan Park,REDNECK RIVIERA NASHVILLE,0.6055,null,0.6055,0,1,0.4317,7,4,NO_MATCH,Below raised POSSIBLE tolerance
+A049_NEIGH,B035_JELLY,Neighbors Nashville - Sylvan Park,JELLY ROLL'S GOOD NIGHT NASHVILLE,0.5935,null,0.5935,0,1,0.4281,8,2,NO_MATCH,Below raised POSSIBLE tolerance
+A050_NEVER,B055_NEVER,Never Never,NEVER NEVER,1,null,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A050_NEVER,B093_TWINK,Never Never,TWIN KEGS,0.4242,null,0.4242,0.6456,1,0.6032,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A051_NIGHT,B056_NIGHT,Night We Met,NIGHT WE MET,1,null,1,0.9529,1,0.8835,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A051_NIGHT,B035_JELLY,Night We Met,JELLY ROLL'S GOOD NIGHT NASHVILLE,0.4227,null,0.4227,0,1,0.3768,2,5,NO_MATCH,Below raised POSSIBLE tolerance
+A052_OLDGL,B058_OLDGL,Old Glory,Old Glory,1,1,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A053_OLERE,B059_OLERE,Ole Red,OLE RED NASHVILLE,0.8824,null,0.8824,1,0,0.825,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A054_PEARL,B060_PEARL,Pearl diver,PEARL DIVER,1,null,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A055_PLAYD,B061_PLAYD,Play Dance Bar,PLAY DANCE BAR,1,null,1,1,0,0.825,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A056_PLAYE,B062_PLAYE,Players Inn,Players Inn,1,0.9833,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A056_PLAYE,B061_PLAYD,Players Inn,PLAY DANCE BAR,0.8291,null,0.8291,0,1,0.4987,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A057_REDDO,B065_REDDO,Red Door Saloon,"Red Door Saloon, LLC East",0.8762,0.9231,0.9231,1,0,0.8019,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A058_REDNE,B066_REDNE,Redneck Riviera,REDNECK RIVIERA NASHVILLE,0.92,null,0.92,1,0,0.825,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A059_RENUI,B067_REUNI,Renuion,REUNION,0.9619,null,0.9619,0.8025,1,0.8194,1,1,LIKELY,Strong name + good address; phone not conflicting
+A061_RIPPY,B068_RIPPY,Rippy's Honky Tonk,Rippy's,1,0.4929,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A062_ROADS,B069_ROADS,Roadside Bar & Grill,Roadside Bar & Grill,1,0.3542,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A063_ROBER,B070_ROBER,Robert's Western World,Robert's Western World,1,null,1,0.8718,1,0.8551,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A063_ROBER,B099_WORLD,Robert's Western World,World Famous Tootsies Orchid L,0.5582,0.5079,0.5582,0,1,0.4174,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A064_SANTA,B082_THELE,Santa's Pub,THE LEGENDARY SANTA'S PUB,0.4356,null,0.8,1,1,0.7307,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A066_SKULL,B072_SKULL,Skull's Rainbow Room,SKULL'S RAINBOW ROOM,1,null,1,0.9714,1,0.89,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A066_SKULL,B071_RUDYS,Skull's Rainbow Room,Rudy's Jazz Room,0.6549,0.6549,0.6549,0,1,0.4465,2,1,NO_MATCH,Below raised POSSIBLE tolerance
+A066_SKULL,B083_THELI,Skull's Rainbow Room,THE LISTENING ROOM CAFE,0.5581,null,0.5581,0,1,0.4174,3,3,NO_MATCH,Below raised POSSIBLE tolerance
+A067_SONNY,B073_SONNY,Sonny's Patio Pub and Refuge,SONNY'S PATIO PUB & REFUGE,1,null,1,0.8763,1,0.8567,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A068_SPRIN,B008_BIGSH,Springwater,Big Shotz,0.4777,0.3576,0.4777,0.6915,1,0.6353,1,2,NO_MATCH,Below raised POSSIBLE tolerance
+A068_SPRIN,B074_SPRIN,Springwater,Springwater,1,0.9294,1,0,1,0.55,2,1,DIFFERENT_LOCATION,Name matches but addresses conflict - likely same name at a different location
+A069_TAILG,B075_TAILG,TailGate Brewery Music Row,TailGate Brewery Music Row,1,0.4611,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A071_THEBA,B077_THEBA,The Basement,THE BASEMENT,1,null,1,0.9143,1,0.87,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A071_THEBA,B078_THEBA,The Basement,THE BASEMENT EAST,0.9231,null,0.9231,0,1,0.5269,2,2,DIFFERENT_LOCATION,Name matches but addresses conflict - likely same name at a different location
+A072_THEBA,B078_THEBA,The Basement East,THE BASEMENT EAST,1,null,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A072_THEBA,B077_THEBA,The Basement East,THE BASEMENT,0.9231,null,0.9231,0,1,0.5269,2,2,DIFFERENT_LOCATION,Name matches but addresses conflict - likely same name at a different location
+A072_THEBA,B065_REDDO,The Basement East,"Red Door Saloon, LLC East",0.6144,0.5021,0.6144,0,1,0.4343,3,3,NO_MATCH,Below raised POSSIBLE tolerance
+A073_THECE,B018_CELLA,The Cellar Bar,CELLAR BAR,1,null,1,0.95,0,0.8075,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A074_THECO,B079_THECO,The Cobra,The Cobra Nashville,0.8667,null,0.8667,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A075_THEDO,B080_THEDO,The Donelson Pub,THE DONELSON PUB,1,null,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A078_THELI,B045_LIPST,The Lipstick Lounge,Lipstick Lounge,1,0.3889,1,1,0,0.825,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A079_THELO,B084_THELO,The Lost Paddy Irish Pub & Restaurant,THE LOST PADDY IRISH PUB & RESTAURANT,1,null,1,0,0,0.475,1,2,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A080_THEPA,B086_THEPA,The Patterson House,THE PATTERSON HOUSE AND THE CATBIRD SEAT,0.8818,null,0.8818,0.8522,1,0.8128,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A081_THEPU,B063_PUBNA,The Pub - Nashville,"Pub Nashville, LLC",0.9061,0.9061,0.9061,0.9015,1,0.8373,1,1,LIKELY,Strong name + good address; phone not conflicting
+A081_THEPU,B021_DIERK,The Pub - Nashville,DIERKS BENTLEY'S WHISKEY ROW,0.5097,null,0.5097,0.3946,1,0.541,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A081_THEPU,B079_THECO,The Pub - Nashville,The Cobra Nashville,0.8086,null,0.8086,0,1,0.4926,3,2,NO_MATCH,Below raised POSSIBLE tolerance
+A081_THEPU,B085_THENA,The Pub - Nashville,The Nashville Palace,0.7936,0.6197,0.7936,0,1,0.4881,4,2,NO_MATCH,Below raised POSSIBLE tolerance
+A081_THEPU,B059_OLERE,The Pub - Nashville,OLE RED NASHVILLE,0.6658,null,0.6658,0,1,0.4497,5,2,NO_MATCH,Below raised POSSIBLE tolerance
+A081_THEPU,B052_NASHV,The Pub - Nashville,NASHVILLE URBAN WINERY,0.6379,null,0.6379,0,1,0.4414,6,5,NO_MATCH,Below raised POSSIBLE tolerance
+A081_THEPU,B007_BARRE,The Pub - Nashville,BARREL PROOF NASHVILLE,0.4273,0.4859,0.4859,0,1,0.3958,7,6,NO_MATCH,Below raised POSSIBLE tolerance
+A081_THEPU,B066_REDNE,The Pub - Nashville,REDNECK RIVIERA NASHVILLE,0.4563,null,0.4563,0,1,0.3869,8,6,NO_MATCH,Below raised POSSIBLE tolerance
+A081_THEPU,B035_JELLY,The Pub - Nashville,JELLY ROLL'S GOOD NIGHT NASHVILLE,0.4091,null,0.4091,0,1,0.3727,9,6,NO_MATCH,Below raised POSSIBLE tolerance
+A082_THERE,B064_REDDO,The Red Door Saloon,RED DOOR SALOON LLC,1,null,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A082_THERE,B065_REDDO,The Red Door Saloon,"Red Door Saloon, LLC East",0.8762,0.9231,0.9231,0,0,0.4519,2,2,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A084_THEST,B087_THEST,The Stage on Broadway,The Stage on Broadway,1,1,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A084_THEST,B037_KANEB,The Stage on Broadway,KANE BROWN'S ON BROADWAY,0.7136,null,0.7136,0,1,0.4641,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A084_THEST,B088_THEST,The Stage on Broadway,The Station Inn,0.6846,0.5098,0.6846,0,1,0.4554,3,2,NO_MATCH,Below raised POSSIBLE tolerance
+A085_THEST,B088_THEST,The Station Inn,The Station Inn,1,0.5059,1,0.9529,0,0.8085,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A085_THEST,B087_THEST,The Station Inn,The Stage on Broadway,0.6846,0.6846,0.6846,0,0,0.3804,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A086_THETW,B089_THETW,The Twelve Thirty Club,THE TWELVE THIRTY CLUB,1,null,1,1,0,0.825,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A086_THETW,B025_FLAMI,The Twelve Thirty Club,FLAMINGO COCKTAIL CLUB,0.5253,null,0.5253,0,0,0.3326,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A087_THETW,B093_TWINK,The Twin Kegs,TWIN KEGS,1,null,1,0.792,0,0.7522,1,1,PROBABLE,Good name with address or phone support
+A088_THEVA,B037_KANEB,The Valentine,KANE BROWN'S ON BROADWAY,0.4537,null,0.4537,1,1,0.7361,1,1,NO_MATCH,Below raised POSSIBLE tolerance
+A089_THIRD,B090_THIRD,Third and Home,THIRD AND HOME,1,null,1,0.95,0,0.8075,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A090_TINRO,B091_TINRO,Tin Roof,TIN ROOF,1,null,1,0.8052,0,0.7568,1,1,LIKELY,Strong name + good address; phone not conflicting
+A091_TINRO,B092_TINRO,Tin Roof,Tin Roof,1,0.88,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A091_TINRO,B091_TINRO,Tin Roof,TIN ROOF,1,null,1,0,1,0.55,2,2,DIFFERENT_LOCATION,Name matches but addresses conflict - likely same name at a different location
+A092_TOOTS,B099_WORLD,Tootsies Orchid Lounge,World Famous Tootsies Orchid L,0.6667,0.8423,0.8423,1,1,0.8527,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A094_TWINK,B093_TWINK,Twin Kegs II,TWIN KEGS,0.95,null,0.95,0,1,0.535,1,3,DIFFERENT_LOCATION,Name matches but addresses conflict - likely same name at a different location
+A095_URBAN,B094_URBAN,Urban Cowboy - Nashville Arcade,URBAN COWBOY ARCADE,0.8963,null,0.8963,0.6593,1,0.775,1,1,POSSIBLE,Weak signals; passed pre-filter but low confidence
+A095_URBAN,B052_NASHV,Urban Cowboy - Nashville Arcade,NASHVILLE URBAN WINERY,0.5663,null,0.5663,0,1,0.494,2,3,NO_MATCH,Below raised POSSIBLE tolerance
+A095_URBAN,B079_THECO,Urban Cowboy - Nashville Arcade,The Cobra Nashville,0.7502,null,0.7502,0,1,0.4751,3,3,NO_MATCH,Below raised POSSIBLE tolerance
+A095_URBAN,B007_BARRE,Urban Cowboy - Nashville Arcade,BARREL PROOF NASHVILLE,0.6749,0.5396,0.6749,0,1,0.4525,4,2,NO_MATCH,Below raised POSSIBLE tolerance
+A095_URBAN,B059_OLERE,Urban Cowboy - Nashville Arcade,OLE RED NASHVILLE,0.6639,null,0.6639,0,1,0.4492,5,3,NO_MATCH,Below raised POSSIBLE tolerance
+A095_URBAN,B066_REDNE,Urban Cowboy - Nashville Arcade,REDNECK RIVIERA NASHVILLE,0.6055,null,0.6055,0,1,0.4317,6,3,NO_MATCH,Below raised POSSIBLE tolerance
+A095_URBAN,B035_JELLY,Urban Cowboy - Nashville Arcade,JELLY ROLL'S GOOD NIGHT NASHVILLE,0.5804,null,0.5804,0,1,0.4241,7,3,NO_MATCH,Below raised POSSIBLE tolerance
+A095_URBAN,B085_THENA,Urban Cowboy - Nashville Arcade,The Nashville Palace,0.488,0.5391,0.5391,0,1,0.4117,8,5,NO_MATCH,Below raised POSSIBLE tolerance
+A096_VILLA,B095_VILLA,Village Pub and Beer Garden,Village Pub & Beer Garden,1,0.5111,1,1,0,0.825,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A097_VINYL,B096_VINYL,Vinyl Tap,VINYL TAP,1,null,1,0,0,0.475,1,1,NAME_LOCATION,Name-only match - one record has no city/zip (matched without location)
+A099_WHISK,B097_WHISK,Whisky Bent Saloon,WHISKEY BENT SALOON,0.947,null,0.947,1,0,0.8091,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A100_WILBU,B098_WILBU,Wilburn Street Tavern,WILBURN STREET TAVERN,1,null,1,1,1,0.9,1,1,DEFINITE,"Address confirmed with shared name signal - same business, name variant or abbreviation"
+A100_WILBU,B013_BOURB,Wilburn Street Tavern,Bourbon Street Blues & Boogie,0.731,0.5913,0.731,0,1,0.4693,2,2,NO_MATCH,Below raised POSSIBLE tolerance
+A100_WILBU,B026_FLEET,Wilburn Street Tavern,FLEET STREET PUB,0.6835,null,0.6835,0,1,0.4551,3,2,NO_MATCH,Below raised POSSIBLE tolerance
