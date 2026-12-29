@@ -34,12 +34,5 @@ The hand-reviewed list is my own local judgment, not a verified ground truth, so
 
 The [final output](sample_output_final.csv) retains all 156 rows in their original order but only **14 of that run's original 61 columns**: `id_a`, `id_b`, `name_raw_a`, `name_raw_b`, `biz_name_score`, `legal_name_score`, `eff_name_score`, `address_score`, `city_match`, `composite_score`, `best_match_rank_a`, `best_match_rank_b`, `tier`, `tier_reason`. No retained values were recalculated or changed. Address and phone values are omitted. Literal `null` denotes unavailable values; it is not zero.
 
-## November 2026 synthetic demonstration, not an accuracy benchmark
-On November 8, 2026 (America/Chicago, CST), I manually ran an earlier version of the underlying Databricks demonstration with **20 embedded synthetic records per source**. The exported results contained **20 pairs: 19 DEFINITE and one BUSINESS_CHANGE**, with no duplicate ID pairs. This supports a working example of the methods, not measured accuracy, recall, speed or reduction rates.
-
-[The labeled synthetic output](sample_output_synthetic.csv) retains all 20 rows from the November synthetic run in their original order but only **11 of that run's original 49 columns**: `id_a`, `id_b`, `name_raw_a`, `name_raw_b`, `biz_name_score`, `address_score`, `phone_match`, `city_match`, `composite_score`, `tier`, `tier_reason`. No retained values were recalculated or changed. Address/phone values and other diagnostic fields are omitted to keep the example focused.
-
-The synthetic fixture has identical normalized address scores, no observed phone/suite conflicts and only two tiers. It is not held-out evaluation data. Scores are not calibrated probabilities. Office Depot / Office Max being labeled DEFINITE is a useful edge case, not verified identity; BUSINESS_CHANGE is likewise a rule interpretation rather than a verified event.
-
 ## Scope and safety
 Only this README, selected excerpts and two reduced CSV files are included. No complete notebook, credentials, live workspace links, connections, automation or hosting are included or needed to inspect the example. I performed the underlying runs; the excerpts and data were subsequently reviewed statically. No license file has been added. The OpenStreetMap data in the final output remains subject to the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
